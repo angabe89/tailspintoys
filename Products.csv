@@ -1,0 +1,21 @@
+ProductSKU	ProductName	KitType	Channels	RetailPrice	WholesalePrice	CategoryID	ItemGroupID	DemographicID
+1010-GL120-3C	Trainer - Tailspin GL-120	RTF	3	65	45,45	4	1	4
+1010-GL155-4C	Trainer - Tailspin GL-155	RTF	4	179	125,17	4	1	3
+2030-PCUB-3C	Tailspin Piper Cub 3 Channel	RTF	3	70	48,95	5	1	2
+2030-PCUB-4C	Tailspin Piper Cub 4 Channel	RTF	4	160	111,89	5	1	3
+2050-P47-4C	Tailspin P47 4 Channel	RTF	4	100	69,93	6	1	3
+2050-P47-5C	Tailspin P47 5 Channel	RTF	5	259	181,12	6	1	1
+2055-P51-5C	Tailspin P51	RTF	5	250	174,83	6	1	1
+2060-SKYT-5C	Tailspin SkyTrainer	RTF	5	169	118,18	5	1	1
+3010-TAVM2-11-3C	Tailspin Aviator Mk2-11	KIT	3	139	97,2	4	1	3
+3010-TAVM2-12-4C	Tailspin Aviator Mk2-12	KIT	4	155	108,39	5	1	3
+3010-TAVM2-15-4C	Tailspin Aviator Mk2-15	KIT	4	169	118,18	5	1	3
+3010-TWAR-BM32-5C	Tailspin Warbird BM32	KIT	5	289	202,1	6	1	1
+3050-THeli-Co-Ax Pro-4C	Tailspin Heli - Co-Ax Pro Mk I - 4ch	KIT	4	309	216,08	1	2	3
+3050-THeli-MaxPro-6C	Tailspin Heli - Max Pro Flight - 6ch	KIT	6	459	320,98	2	2	5
+3050-THeli-Pro-5C	Tailspin Heli - Pro Mk III - 5ch	KIT	5	319	223,08	3	2	1
+4010-3CAX-B-3C	Tailspin 3CAX-B Helicopter	RTF	3	50	34,97	1	2	4
+4010-3CFP-I-3C	Tailspin 3CFP-I Helicopter	RTF	3	119	83,22	3	2	2
+4030-4CAX-B-4C	Tailspin 4CAX-B Helicopter	RTF	4	120	83,92	1	2	3
+4030-4CFP-I-4C	Tailspin 4CFP-I Helicopter	RTF	4	140	97,9	3	2	2
+4040-6CCP-A-6C	Tailspin 6CCP-A Helicopter	RTF	6	190	132,87	2	2	5
